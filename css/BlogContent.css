@@ -1,0 +1,30 @@
+.content {
+  font-size: 14px;
+  color: #374151;
+}
+
+.content p {
+  margin-bottom: 20px;
+}
+
+.content__lead {
+  font-weight: 500;
+}
+
+.content__highlight {
+  max-width: 839px;
+  padding: 24px;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .content__highlight {
+    padding: 16px;
+    font-size: 15px;
+    line-height: 22px;
+  }
+}
